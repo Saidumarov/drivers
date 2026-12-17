@@ -11,7 +11,6 @@
     "build": "pnpm -r run build",
     "typecheck": "pnpm -r run typecheck",
     "lint": "eslint .",
-    "test": "pnpm -r run test",
     "format": "prettier --write .",
     "format:check": "prettier --check ."
   },
