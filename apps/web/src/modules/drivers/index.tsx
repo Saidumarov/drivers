@@ -30,7 +30,6 @@ const Drivers = () => {
 
       <div className="min-h-0 flex-1 overflow-hidden rounded-2xl border bg-card">
         <div className="scrollbar h-full overflow-auto ">
-         
           <div className="sticky top-0 z-20 h-0.5 overflow-hidden">
             {isRefetching && <div className="h-full w-1/4 animate-progress bg-foreground" />}
           </div>
