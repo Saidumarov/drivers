@@ -89,7 +89,10 @@ const SortButton = ({ label, active, order, onClick }: SortButtonProps) => {
   }
 
   return (
-    <button onClick={onClick} className="flex items-center gap-1 hover:text-foreground">
+    <button
+      onClick={onClick}
+      className="flex items-center gap-1 hover:text-foreground cursor-pointer"
+    >
       {label}
       {icon}
     </button>
